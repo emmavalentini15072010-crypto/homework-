@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My App</title>
+</head>
+<body>
+  <h1>La mia app compiti</h1>
+  <input type="text" id="task" placeholder="Scrivi compito">
+  <button onclick="addTask()">Aggiungi</button>
+  <ul id="list"></ul>
+
+  <script>
+    function addTask() {
+      let task = document.getElementById("task").value;
+      let li = document.createElement("li");
+      li.textContent = task;
+      document.getElementById("list").appendChild(li);
+    }
+  </script>
+</body>
+</html>
